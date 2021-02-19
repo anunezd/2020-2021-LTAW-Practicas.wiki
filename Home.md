@@ -8,7 +8,7 @@ Por hacer:
 * Enlaces: Recopilación de enlaces externos que consideres importantes, relacionados con la información contenida en esta página principal
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
-# BIENVENIDO A LA WIKI DE LA PRÁCTICA 0 DE LTAW
+# BIENVENIDO A LA WIKI DE PRACTICAS DE LTAW
 ![](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P0/BG.jpg)
 
 * Soy Alejandro Núñez, estudiante de 4º de ISAM en la ETSIT de la URJC, @anunezd93 en IG.
