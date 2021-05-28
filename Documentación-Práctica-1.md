@@ -1,11 +1,16 @@
 ## Índice 
+[Introducción]
+[Implementación]
+[Funcionamiento]
+[Mejoras]
+[Licencias]
 
-## [Introducción]
+## Introducción
 
-## [Implementación]
+## Implementación
 
-## [Funcionamiento]
+## Funcionamiento
 
-## [Mejoras]
+## Mejoras
 
 ## Licencias
