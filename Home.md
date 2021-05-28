@@ -17,7 +17,6 @@
 > * GPU: NVIDIA GeForce GTX 960M
 # Seguimiento Tareas
 | Practica | Especificaciones | Wiki |
-| -- | -- | -- |
 | P1 | En revisión | En revisión |
 | -- | -- | -- |
 | P2 | En revisión | En revisión |
