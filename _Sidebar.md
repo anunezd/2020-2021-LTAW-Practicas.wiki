@@ -1,4 +1,4 @@
-Página Principal(https://github.com/anunezd/2020-2021-LTAW-Practicas)
+[Página Principal](https://github.com/anunezd/2020-2021-LTAW-Practicas)
 
 ## Documentación
 
