@@ -20,7 +20,7 @@
 # Seguimiento Tareas
 | Practica | Especificaciones | Wiki |
 | -- | -- | -- |
-| P0 | En revisión | En revisión |
+| P0 | OK | OK |
 | P1 | En revisión | En revisión |
 | P2 | En revisión | En revisión |
 | P3 | En revisión | En revisión |
