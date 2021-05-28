@@ -13,5 +13,4 @@
 ## Mejoras
 
 ## Licencias
-![](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png){width='100px'}
-![](https://camo.githubusercontent.com/6dad233a3aa2db338136131faf6fbbcb4fa12e10909beba2f72b2df985937bc0/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f322f32662f43435f42592d53415f332e302e706e67.jpg){width='100px'}
+![](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P0/wiki/licencia.png){width='100px'}
