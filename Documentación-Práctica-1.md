@@ -13,4 +13,4 @@
 ## Mejoras
 
 ## Licencias
-![](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P0/wiki/licencia.png){width='100px'}
+![](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P0/wiki/licencia.png){width='10px'}
