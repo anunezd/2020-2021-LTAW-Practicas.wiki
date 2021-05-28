@@ -2,9 +2,9 @@
 ![](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P0/BG.jpg)
 
 # ÍNDICE DE CONTENIDO
-1. [CV]
-2. [Equipo]
-3. [Seguimiento Tareas]
+1. [CV](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki#cv)
+2. [Equipo](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki#equipo)
+3. [Seguimiento Tareas](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki#seguimiento-tareas)
 
 # CV
 * Soy Alejandro Núñez, estudiante de 4º de ISAM en la ETSIT de la URJC.
