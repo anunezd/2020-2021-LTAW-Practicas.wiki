@@ -13,7 +13,7 @@
 * **Base de datos**: Implementada en el fichero **tienda.json**. Tiene los datos de los usuarios, productos y pedidos.
 * **Servidor**: Se implementa utilizando **node.js** y esta contenido en el fichero tienda.js en la carpeta P2. Cuenta con 5 productos
 * **Cliente**: Se implementa utilizando html y css. Los archivos html están en la propia carpeta P2, el principal es **portada.html**. Los archivos css y las imágenes están contenidos en sus respectivas carpetas. 
-* **Login**: Disponible en la página principal. El usuario **root **y **anundezd** están previamente registrados. La contraseña del usuario **root **es **0000**.
+* **Login**: Disponible en la página principal. El usuario **root ** y **anundezd** están previamente registrados. La contraseña del usuario **root ** es **0000**.
 * **Carrito**: Disponible en todas las páginas(una vez se haya registrado el usuario). Esta pensando para añadir un único producto para simplificar el proceso.
 * **Formulario compra**: Es lo que se mostrará al pulsar en el carrito, mostrará los productos a comprar, y pedirá la dirección de envio y la tarjeta de pago. Un vez se haya validado el pedido es aceptado.
 * **Búsqueda con autocompletado**: Disponible en la página principal. Al introducir 3 letras buscará las coincidencias con los productos guardados en la base de datos.
