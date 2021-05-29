@@ -14,7 +14,7 @@
 ## Funcionamiento
 Para comenzar habrá que lanzar el comando `node tienda.js` en un terminal. Esto pondrá en marcha el servidor que hemos creado, en el puerto 9000. Ahora se tendrá que abrir un navegador, y dirigirse a la url `http://localhost:9000/`, de está manera tendremos acceso a la tienda.
 ## Imágenes 
-Aquí se pueden ver dos imágenes de la tienda terminada. Debido a los tipo de navegadores y a la diferente resolución de las pantallas, la web no se mostrará siempre de la misma manera, por eso se incluyen las muestras de como se diseño en un primer momento.
+Aquí se pueden ver dos imágenes de la tienda terminada. Debido a los tipos de navegadores y a la diferente resolución de las pantallas, la web no se mostrará siempre de la misma manera, por eso se incluyen las muestras de como se diseño en un primer momento.
 ![portada](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P1/wiki/portada.JPG)
 ![portada](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P1/wiki/muestra.JPG)
 ## Mejoras
