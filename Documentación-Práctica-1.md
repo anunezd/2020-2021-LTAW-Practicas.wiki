@@ -17,6 +17,6 @@ Aquí se pueden ver dos imágenes de la tienda terminada. Debido a los tipo de n
 ![portada](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P1/wiki/portada.JPG)
 ![portada](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P1/wiki/muestra.JPG)
 ## Mejoras
-
+Esta práctica no incluye ninguna mejora
 ## Licencias
 ![licencia](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P0/wiki/licencia2.png)
