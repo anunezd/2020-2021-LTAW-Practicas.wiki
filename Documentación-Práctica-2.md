@@ -6,6 +6,7 @@
 5. [Mejoras](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-1#mejoras)
 6. [Licencias](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-1#licencias)
 ## Introducción
+[Enunciado](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L5:-Practica-2_1#introducci%C3%B3n)
 Las especificaciones indican crear una tienda on-line, se tendrá que crear tanto la parte del servidor como la del cliente.
 ## Implementación
 * **Servidor**: Se implementa utilizando node.js y esta contenido en el fichero tienda.js en la carpeta P1.
