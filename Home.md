@@ -21,7 +21,7 @@
 | Practica | Especificaciones | Wiki |
 | -- | -- | -- |
 | P0 | OK | OK |
-| P1 | En revisión | En revisión |
+| P1 | OK | OK |
 | P2 | En revisión | En revisión |
 | P3 | En revisión | En revisión |
 | P4 | En revisión | En revisión |
