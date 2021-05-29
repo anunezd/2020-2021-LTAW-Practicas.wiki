@@ -23,7 +23,7 @@ Lo primero que se recomienda hacer al cargar la web es borrar la cookies del nav
 ## Imágenes
 Aquí se pueden ver dos imágenes de la tienda terminada. Debido a los tipo de navegadores y a la diferente resolución de las pantallas, la web no se mostrará siempre de la misma manera, por eso se incluyen las muestras de como se diseño en un primer momento.
 ![portada](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P2/wiki/portada.JPG)
-![formulario](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P1/wiki/formulariocompra.JPG)
+![formulario](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P2/wiki/formulariocompra.JPG)
 ## Mejoras
 La única mejora incluida es la de autenticación con usuario y contraseña.
 ## Licencias
