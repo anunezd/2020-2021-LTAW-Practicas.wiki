@@ -10,7 +10,7 @@
 * Las especificaciones indican crear una tienda on-line, se tendrá que crear tanto la parte del servidor como la del cliente.
 ## Implementación
 * **Servidor**: Se implementa utilizando node.js y esta contenido en el fichero tienda.js en la carpeta P1.
-* **Servidor**: Se implementa utilizando html y css. Los archivos html están en la propia carpeta P1, el principal es portada.html. Los archivos css y las imágenes están contenidos en sus respectivas carpetas. 
+* **Cliente**: Se implementa utilizando html y css. Los archivos html están en la propia carpeta P1, el principal es portada.html. Los archivos css y las imágenes están contenidos en sus respectivas carpetas. 
 ## Funcionamiento
 Para comenzar habrá que lanzar el comando `node tienda.js` en un terminal. Esto pondrá en marcha el servidor que hemos creado, en el puerto 900. Ahora se tendrá que abrir un navegador, y dirigirse a la url `http://localhost:9000/`, de está manera tendremos acceso a la tienda.
 ## Imágenes 
