@@ -18,7 +18,7 @@ Con los dos clientes activos solo queda comprobar que el intercambio de mensajes
 ## Imágenes
 Aquí se pueden ver dos imágenes del chat terminado. Debido a los tipo de navegadores y a la diferente resolución de las pantallas, la web no se mostrará siempre de la misma manera, por eso se incluyen las muestras de como se diseño en un primer momento.
 ![chat](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P3/wiki/chat.JPG)
-![comando](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P3/wiki/comando.JPG)
+![comandos](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P3/wiki/comandos.JPG)
 ## Mejoras
 La única mejora incluida es la de mostrar los usuarios conectados mediante el comando **/usr-online**.
 ## Licencias
