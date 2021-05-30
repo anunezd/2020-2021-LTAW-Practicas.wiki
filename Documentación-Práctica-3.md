@@ -1,6 +1,6 @@
 ## Índice 
 1. [Introducción](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#introducci%C3%B3n)
-2. [Implementación](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#implementac%C3%B3n)
+2. [Implementación](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#implementaci%C3%B3n)
 3. [Funcionamiento](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#funcionamiento)
 4. [Imágenes](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#imágenes)
 5. [Mejoras](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#mejoras)
