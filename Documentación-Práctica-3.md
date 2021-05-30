@@ -6,7 +6,7 @@
 5. [Mejoras](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#mejoras)
 6. [Licencias](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#licencias)
 ## Introducción
-* [Enunciado](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L5:-Practica-2_1#introducci%C3%B3n)
+* [Enunciado](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L9:-Practica-3_1#pr%C3%A1ctica-3-especifiaciones)
 * Las especificaciones indican añadir nuevos mecanismo que permitan interacciones entre cliente y servidor a la tienda creada en la P1.
 * Se añade registro de usuario, carrito de compra, búsqueda con autocompletado y procesado de compra.
 ## Implementación
