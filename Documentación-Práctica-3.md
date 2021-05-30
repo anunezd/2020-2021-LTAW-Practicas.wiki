@@ -9,7 +9,7 @@
 * [Enunciado](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L9:-Practica-3_1#pr%C3%A1ctica-3-especifiaciones)
 * Las especificaciones piden construir una aplicación Web de Chat, en la que se puedan mantener conversaciones entre varios usuarios mediante navegadores web. Para el intercambio de datos entre cliente y servidor se utilizará la biblioteca **socket.io** y para el desarrollo de la aplicación **Node**.
 ## Implementación
-* **Servidor**: Se implementa utilizando **node.js** y esta contenido en el fichero **server.js** en la carpeta P3. El servidor se encarga de recibir los mensajes y reenviarlos a cada cliente. Tambien cuenta con comando especiales que se podrán ver enviando un mensaje **/help**.
+* **Servidor**: Se implementa utilizando **node.js** y esta contenido en el fichero **server.js** en la carpeta P3. El servidor se encarga de recibir los mensajes y reenviarlos a cada cliente. Tambien cuenta con comandos especiales que se podrán ver enviando un mensaje **/help**.
 * **Cliente**: Se implementa utilizando JS, HTML y CSS y esta contenido en la carpeta P3. El cliente se encarga de registrar el nombre del participante y de enviar los mensajes que el usuario escribe en el display.
 ## Funcionamiento
 Para comenzar habrá que lanzar el comando `node server.js` en un terminal. Esto pondrá en marcha el servidor en el puerto 8080. Ahora se tendrán que abrir varios  navegadores, y dirigirse a la url `http://localhost:8080/`, de está manera tendremos acceso al chat.
