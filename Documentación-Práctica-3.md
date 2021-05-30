@@ -7,24 +7,19 @@
 6. [Licencias](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#licencias)
 ## Introducción
 * [Enunciado](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L9:-Practica-3_1#pr%C3%A1ctica-3-especifiaciones)
-* Las especificaciones indican añadir nuevos mecanismo que permitan interacciones entre cliente y servidor a la tienda creada en la P1.
-* Se añade registro de usuario, carrito de compra, búsqueda con autocompletado y procesado de compra.
+* Las especificaciones piden construir una aplicación Web de Chat, en la que se puedan mantener conversaciones entre varios usuarios mediante navegadores web. Para el intercambio de datos entre cliente y servidor se utilizará la biblioteca **socket.io** y para el desarrollo de la aplicación **Node**.
 ## Implementación
-* **Base de datos**: Implementada en el fichero **tienda.json**. Tiene los datos de los usuarios, productos y pedidos.
-* **Servidor**: Se implementa utilizando **node.js** y esta contenido en el fichero tienda.js en la carpeta P2. Cuenta con 5 productos
-* **Cliente**: Se implementa utilizando html y css. Los archivos html están en la propia carpeta P2, el principal es **portada.html**. Los archivos css y las imágenes están contenidos en sus respectivas carpetas. 
-* **Login**: Disponible en la página principal. El usuario **root** y **anundezd** están previamente registrados. La contraseña del usuario **root** es **0000**.
-* **Carrito**: Disponible en todas las páginas (una vez se haya registrado el usuario). Esta pensando para añadir un único producto para simplificar el proceso.
-* **Formulario compra**: Es lo que se mostrará al pulsar en el carrito, mostrará los productos a comprar, y pedirá la dirección de envio y la tarjeta de pago. Un vez se haya validado el pedido es aceptado. Esta página tiene un diseño cutre pero cumple las especificaciones.
-* **Búsqueda con autocompletado**: Disponible en la página principal. Al introducir 3 letras buscará las coincidencias con los productos guardados en la base de datos.
+* **Servidor**: Se implementa utilizando **node.js** y esta contenido en el fichero **server.js** en la carpeta P3. El servidor se encarga de recibir los mensajes y reenviarlos a cada cliente. Tambien cuenta con comando especiales que se podrán ver enviando un mensaje **/help**.
+* **Cliente**: Se implementa utilizando JS, HTML y CSS y esta contenido en la carpeta P3. El cliente se encarga de registrar el nombre del participante y de enviar los mensajes que el usuario escribe en el display.
 ## Funcionamiento
-Para comenzar habrá que lanzar el comando `node tienda.js` en un terminal. Esto pondrá en marcha el servidor en el puerto 9000. Ahora se tendrá que abrir un navegador, y dirigirse a la url `http://localhost:9000/`, de está manera tendremos acceso a la tienda.
-Lo primero que se recomienda hacer al cargar la web es borrar la cookies del navegador, ahora se podrá entrar con el usuario **root** y con la contraseña **0000**. Una vez logueado se podrá entrar la página de cualquier producto y añadirle al carrito de compra. Ahora se podrá pinchar en el carrito de compra y se nos redirigirá a otra página para completar el formulario final y terminar nuestro pedido.
+Para comenzar habrá que lanzar el comando `node server.js` en un terminal. Esto pondrá en marcha el servidor en el puerto 8080. Ahora se tendrán que abrir varios  navegadores, y dirigirse a la url `http://localhost:8080/`, de está manera tendremos acceso al chat.
+Primeramente nos va a pedir un nombre de usuario (si este ya existe nos pedirá otro) que tendremos que introducir, el servidor nos dará la bienvenida, este proceso habrá que hacerlo dos veces mínimo, para tener dos clientes que puedan comunicarse.
+Con los dos clientes activos solo queda comprobar que el intercambio de mensajes es el correcto, enviando varios mensajes desde cada usuario. También se pueden probar las funciones especiales, se muestran enviando un mensaje **/help** desde cualquier cliente. Los mensajes se irán viendo tambien desde el terminal desde el que se lanzo el servidor.
 ## Imágenes
-Aquí se pueden ver dos imágenes de la tienda terminada. Debido a los tipo de navegadores y a la diferente resolución de las pantallas, la web no se mostrará siempre de la misma manera, por eso se incluyen las muestras de como se diseño en un primer momento.
-![portada](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P2/wiki/portada.JPG)
-![formulario](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P2/wiki/formulariocompra.JPG)
+Aquí se pueden ver dos imágenes del chat terminado. Debido a los tipo de navegadores y a la diferente resolución de las pantallas, la web no se mostrará siempre de la misma manera, por eso se incluyen las muestras de como se diseño en un primer momento.
+![chat](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P3/wiki/chat.JPG)
+![comando](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P3/wiki/comando.JPG)
 ## Mejoras
-La única mejora incluida es la de autenticación con usuario y contraseña.
+La única mejora incluida es la de mostrar los usuarios conectados mediante el comando **/usr-online**.
 ## Licencias
 ![licencia](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P0/wiki/licencia2.png)
