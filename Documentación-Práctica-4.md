@@ -1,12 +1,12 @@
 ## Índice 
-1. [Introducción](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#introducci%C3%B3n)
-2. [Implementación](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#implementaci%C3%B3n)
-3. [Funcionamiento](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#funcionamiento)
-4. [Imágenes](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#imágenes)
-5. [Mejoras](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#mejoras)
-6. [Licencias](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-3#licencias)
+1. [Introducción](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-4#introducci%C3%B3n)
+2. [Implementación](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-4#implementaci%C3%B3n)
+3. [Funcionamiento](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-4#funcionamiento)
+4. [Imágenes](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-4#imágenes)
+5. [Mejoras](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-4#mejoras)
+6. [Licencias](https://github.com/anunezd/2020-2021-LTAW-Practicas/wiki/Documentaci%C3%B3n-Pr%C3%A1ctica-4#licencias)
 ## Introducción
-* [Enunciado](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L9:-Practica-3_1#pr%C3%A1ctica-3-especifiaciones)
+* [Enunciado](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L11:-Practica-4_1#pr%C3%A1ctica-4-especificaciones)
 * Las especificaciones piden construir una aplicación Web de Chat, en la que se puedan mantener conversaciones entre varios usuarios mediante navegadores web. Para el intercambio de datos entre cliente y servidor se utilizará la biblioteca **socket.io** y para el desarrollo de la aplicación **Node**.
 ## Implementación
 * **Servidor**: Se implementa utilizando **node.js** y esta contenido en el fichero **server.js** en la carpeta P3. El servidor se encarga de recibir los mensajes y reenviarlos a cada cliente. Tambien cuenta con comandos especiales que se podrán ver enviando un mensaje **/help**.
