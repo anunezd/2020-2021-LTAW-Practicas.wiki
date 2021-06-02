@@ -22,9 +22,9 @@
 | -- | -- | -- |
 | P0 | OK | OK |
 | P1 | OK | OK |
-| P2 | En revisión | En revisión |
-| P3 | En revisión | En revisión |
-| P4 | En revisión | En revisión |
+| P2 | OK | OK |
+| P3 | OK | OK |
+| P4 | OK | OK |
 # Licencias
 ![licencia](https://github.com/anunezd/2020-2021-LTAW-Practicas/blob/main/P0/wiki/licencia2.png)
 
